@@ -27,7 +27,7 @@
     #include <windows.h>        // SetConsoleTextAttribute (colores)
 #endif
 
-using namespace std;
+using namespace std;ssssssss
 
 /* ------------------------------------------------------------------------
    CONSTANTES GLOBALES
