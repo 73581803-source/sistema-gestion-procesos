@@ -13,8 +13,12 @@
                de procesos ejecutados.
  ============================================================================
 */
-
-
+#include <iostream>
+#include <iomanip>
+#include <string>
+#include <cstdlib>
+#include <limits>
+#include <cctype>
 
 #ifdef _WIN32
     #ifndef NOMINMAX
