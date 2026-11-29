@@ -112,7 +112,25 @@ enum Color {
     BLANCO   = 15    // texto de las opciones
 };
 
-
+void color(int c) {
+    cout.flush();   // escribir lo pendiente con el color anterior
+#ifdef _WIN32
+    SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), c);
+#else
+    const char* ansi;
+    switch (c) {
+        case AZUL:     ansi = "\033[1;34m"; break;
+        case VERDE:    ansi = "\033[1;32m"; break;
+        case CIAN:     ansi = "\033[1;36m"; break;
+        case ROJO:     ansi = "\033[1;31m"; break;
+        case MAGENTA:  ansi = "\033[1;35m"; break;
+        case AMARILLO: ansi = "\033[1;33m"; break;
+        case BLANCO:   ansi = "\033[1;37m"; break;
+        default:       ansi = "\033[0m";    break;
+    }
+    cout << ansi;
+#endif
+}
 
 void normal() { color(GRIS); }
 
